@@ -1,6 +1,10 @@
-Provisional name: Project A
+# Provisional name: Project A
 
-Genre: Point and Click (Thriller)
-Plattform: PC
-Language: Java
+
+
+
+* **Genre:** Point and Click (Thriller)
+* **Plattform:** PC
+* **Language:** Java
+
 
